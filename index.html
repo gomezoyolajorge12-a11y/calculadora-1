@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CALCULADORA</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+    
+        <div class="display">
+            <input type="text" id="resultado" readonly placeholder="0" />
+        </div>
+    
+        <div class="botones">
+            <button class="operador" id="limpiar">C</button>
+            <button class="operador" id="borrar">←</button>
+            <button class="operador" id="porcentaje">%</button>
+            <button class="operador" id="dividir">/</button>
+            
+            <button class="numero" id="siete">7</button>
+            <button class="numero" id="ocho">8</button>
+            <button class="numero" id="nueve">9</button>
+            <button class="operador" id="multiplicar">×</button>
+            
+            <button class="numero" id="cuatro">4</button>
+            <button class="numero" id="cinco">5</button>
+            <button class="numero" id="seis">6</button>
+            <button class="operador" id="restar">-</button>
+            
+            <button class="numero" id="uno">1</button>
+            <button class="numero" id="dos">2</button>
+            <button class="numero" id="tres">3</button>
+            <button class="operador" id="sumar">+</button>
+            
+            <button class="numero" id="cero">0</button>
+            <button class="numero" id="decimal">.</button>
+            <button class="operador igual" style="grid-column: span 2;" id="igual">=</button>
+        </div>
+    </div>
+    <script src="app.js"></script>
+</body>
+</html>
